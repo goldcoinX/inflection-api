@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "inflection-api",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "b09d268e-1c99-4b52-b3ab-53785ce9f164",
+			"database_name": "TRIBE_DB"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
